@@ -1,0 +1,23 @@
+
+# ==========================================
+# AI VIRTUAL MOUSE - PROJECT DEPENDENCIES
+# ==========================================
+
+# Computer Vision and Hand Tracking
+opencv-python
+mediapipe
+
+# Mouse and System Control
+pyautogui
+
+# Image Processing
+Pillow
+numpy
+
+# Voice Recognition and Audio Processing
+SpeechRecognition
+sounddevice
+
+# ==========================================
+# GUI: Tkinter (Included with standard Python)
+# ==========================================
